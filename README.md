@@ -2,10 +2,10 @@
 
 # Hey, I'm Gitano 👋
 
-### Passionate Full-Stack Developer • Netherlands 🇳🇱
+### Passionated Full-Stack Developer • Netherlands 🇳🇱
 
 <a href="https://github.com/nederlandsegrondwet">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Passionate+full-stack+developer;Based+in+the+Netherlands;Building+for+the+web" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Passionated+full-stack+developer;Based+in+the+Netherlands;Building+for+the+web" alt="Typing SVG" />
 </a>
 
 </div>
@@ -14,7 +14,7 @@
 
 ## `> about me`
 
-I'm **Gitano**, a passionate full-stack developer from the **Netherlands** 🇳🇱.
+I'm **Gitano**, a passionated full-stack developer from the **Netherlands** 🇳🇱.
 
 I have a lot of experience in the **FiveM ecosystem** and now build web projects around it, from the frontend to the backend.
 
